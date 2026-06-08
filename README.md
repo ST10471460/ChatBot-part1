@@ -2,8 +2,6 @@ A Chatbot for cybersecurity awareness.
 
 The project is a simple chatbot that teach the user about cybersecutity awareness.
 
-Demo video / presentation of the project
-https://youtu.be/37i64NXQjY0
 
 Refrences:
 https://learn.microsoft.com/en-us/dotnet/api/system.media.soundplayer?view=windowsdesktop-10.0 {learing to add sound}
